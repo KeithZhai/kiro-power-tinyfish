@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tinyfish",
+  "version": "1.0.0",
+  "description": "Search the web, read any URL as clean markdown, and send a web agent to click, fill forms and finish multi-step tasks in a real browser, through the hosted TinyFish MCP server.",
+  "author": {
+    "name": "TinyFish",
+    "email": "support@tinyfish.io",
+    "url": "https://tinyfish.ai"
+  },
+  "homepage": "https://docs.tinyfish.ai/mcp-integration",
+  "repository": "https://github.com/KeithZhai/kiro-power-tinyfish",
+  "license": "MIT",
+  "keywords": [
+    "tinyfish",
+    "web search",
+    "search the web",
+    "fetch url",
+    "read webpage",
+    "scrape",
+    "web scraping",
+    "browser automation",
+    "web agent",
+    "fill form"
+  ]
+}
