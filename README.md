@@ -17,3 +17,9 @@ The first TinyFish tool call opens a browser to sign in.
 - `plugin.json`: the manifest (name, description, activation keywords)
 - `mcp.json`: the TinyFish MCP server
 - `dev.kiro/INSTRUCTIONS.md`: the guide Kiro gives the agent when the power activates
+
+## Privacy and support
+
+- Privacy policy: https://www.tinyfish.ai/privacy-policy
+- Support: support@tinyfish.io, or open an issue at https://github.com/tinyfish-io/tinyfish-cookbook/issues
+- Docs: https://docs.tinyfish.ai/mcp-integration
